@@ -38,7 +38,7 @@ class TestHelper:
                 ]
             },
         }
-        mocker.get("https://query.wikidata.org/sparql", json=result)
+        mocker.get("https://query-next.wikidata.org/sparql", json=result)
 
 
 class QueryTests(TestCase):
