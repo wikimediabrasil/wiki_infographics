@@ -14,7 +14,7 @@ SELECT ?item ?itemLabel ?stateLabel ?population ?date WHERE {
   ?population_node pq:P459 wd:Q39825. # only census
   MINUS { ?item wdt:P1376 []. } # remove capitals
   ?item wdt:P131 ?state. # group by state
-  FILTER (?date >= "1970-01-01"^^xsd:dateTime) # after 1970
+  FILTER (?date >= "1970-01-01T00:00:00"^^xsd:dateTime) # after 1970
   SERVICE wikibase:label { bd:serviceParam wikibase:language "pt-br". }
 }
 """

@@ -39,7 +39,7 @@ def df_from_query(sparql_string):
 
 
 def get_response(sparql_string):
-    url = "https://query.wikidata.org/sparql"
+    url = "https://query-next.wikidata.org/sparql"
     params = {"query": sparql_string, "format": "json"}
     headers = {"User-agent": "Wiki-Infographics 1.0", "Accept": "application/json"}
     return requests.get(url, headers=headers, params=params)
