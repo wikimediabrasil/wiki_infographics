@@ -1,6 +1,6 @@
-django==5.1.8
+django==5.2.18
 requests==2.32.3
-pandas==2.2.3
+pandas==3.0.4
 python-dotenv==1.1.0
 gunicorn==22.0.0
 whitenoise==6.9.0
